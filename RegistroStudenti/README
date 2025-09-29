@@ -1,0 +1,18 @@
+Student Register è un'applicazione desktop sviluppata in Python con PyQt5 e
+Pandas, che permette di gestire e visualizzare i dati degli studenti.
+L'applicazione offre funzionalità per aggiungere, rimuovere, filtrare
+e ordinare studenti, genera grafici interattivi per visualizzare statistiche sui voti.
+Oltretutto include anche un sistema di login per gli admin
+
+Caratteristiche
+
+1. Uso di file CSV per la visualizzazione dei dati in una tabella interattiva
+2. Filtri
+3. Gestione studenti
+4. Ordinamento per voto
+5. Visualizzazione grafica
+6. Sistema di login
+
+Requisiti
+1. Python 3.10 o superiore
+2. Librerie Python: PyQt5, pandas, matplotlib
